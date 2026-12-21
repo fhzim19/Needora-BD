@@ -1,0 +1,14 @@
+<?php
+// Product catalogue is intentionally stored in a PHP array (no MySQL or JSON).
+$PRODUCTS = [
+ ['id'=>'p01','name'=>'Wireless Mouse','category'=>'Electronics','price'=>320,'description'=>'Comfortable everyday wireless mouse.','symbol'=>'⌁','theme'=>'art-blue','image'=>'https://images.unsplash.com/photo-1527814050087-3793815479db?w=900&auto=format&fit=crop&q=85'],
+ ['id'=>'p02','name'=>'USB-C Fast Cable','category'=>'Electronics','price'=>250,'description'=>'Durable cable for daily charging.','symbol'=>'ϟ','theme'=>'art-gold','image'=>'https://images.unsplash.com/photo-1583863788434-e58a36330cf0?w=900&auto=format&fit=crop&q=85'],
+ ['id'=>'p03','name'=>'Wired Earphones','category'=>'Electronics','price'=>450,'description'=>'Simple earphones for calls and music.','symbol'=>'♫','theme'=>'art-lilac','image'=>'https://images.unsplash.com/photo-1583394838336-acd977736f90?w=900&auto=format&fit=crop&q=85'],
+ ['id'=>'p04','name'=>'A4 Spiral Notebook','category'=>'Stationery','price'=>110,'description'=>'Notebook for class notes and planning.','symbol'=>'▤','theme'=>'art-green','image'=>'https://images.unsplash.com/photo-1544816155-12df9643f363?w=900&auto=format&fit=crop&q=85'],
+ ['id'=>'p05','name'=>'Pen Set','category'=>'Stationery','price'=>90,'description'=>'Smooth-writing pens for everyday use.','symbol'=>'✎','theme'=>'art-pink','image'=>'https://images.unsplash.com/photo-1455390582262-044cdead277a?w=900&auto=format&fit=crop&q=85'],
+ ['id'=>'p06','name'=>'Sticky Notes Pack','category'=>'Stationery','price'=>130,'description'=>'Colourful notes for reminders.','symbol'=>'▧','theme'=>'art-yellow','image'=>'https://images.unsplash.com/photo-1517842645767-c639042777db?w=900&auto=format&fit=crop&q=85'],
+ ['id'=>'p07','name'=>'Water Bottle','category'=>'Accessories','price'=>280,'description'=>'Reusable bottle for campus and travel.','symbol'=>'◒','theme'=>'art-blue','image'=>'https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=900&auto=format&fit=crop&q=85'],
+ ['id'=>'p08','name'=>'Canvas Tote Bag','category'=>'Accessories','price'=>390,'description'=>'Lightweight carry bag for essentials.','symbol'=>'▱','theme'=>'art-green','image'=>'https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=900&auto=format&fit=crop&q=85'],
+ ['id'=>'p09','name'=>'Phone Stand','category'=>'Accessories','price'=>180,'description'=>'Compact stand for hands-free viewing.','symbol'=>'▰','theme'=>'art-lilac','image'=>'https://images.unsplash.com/photo-1586953208448-b95a79798f07?w=900&auto=format&fit=crop&q=85'],
+ ['id'=>'p10','name'=>'Desk Organizer','category'=>'Stationery','price'=>350,'description'=>'Keep your study desk tidy.','symbol'=>'▦','theme'=>'art-gold','image'=>'https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=900&auto=format&fit=crop&q=85'],
+];
